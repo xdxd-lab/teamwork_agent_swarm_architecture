@@ -1,0 +1,19 @@
+{
+  "id": "04",
+  "role": "DEV",
+  "reading": "F",
+  "take": 5,
+  "preset": "ryan",
+  "text": "试过啦。放得下，却看不清。",
+  "instruct": "清晰自然的男聲，平靜地說話，語調略帶好奇。",
+  "seed": 9131,
+  "temperature": 0.64,
+  "sample_rate": 24000,
+  "duration": 4.08,
+  "f0": [
+    101,
+    137,
+    158
+  ],
+  "elapsed": 1.0
+}

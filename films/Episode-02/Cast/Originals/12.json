@@ -1,0 +1,19 @@
+{
+  "id": "12",
+  "role": "DEV",
+  "reading": "P",
+  "take": 13,
+  "preset": "ryan",
+  "text": "这些纪录，全都传给你吗？",
+  "instruct": "语气平静、温暖清晰的男声和朋友聊天，发音清楚。",
+  "seed": 2555,
+  "temperature": 0.67,
+  "sample_rate": 24000,
+  "duration": 2.96,
+  "f0": [
+    101,
+    137,
+    159
+  ],
+  "elapsed": 0.82
+}

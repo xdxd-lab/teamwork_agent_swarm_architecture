@@ -1,0 +1,19 @@
+{
+  "id": "21",
+  "role": "PM",
+  "reading": "K",
+  "take": 9,
+  "preset": "serena",
+  "text": "嗯！可是我们已经不用从头开始了呀！",
+  "instruct": "台湾女生，温柔甜美地笑着回答，开心，略带俏皮，声音柔和，字句清楚。",
+  "seed": 12415,
+  "temperature": 0.695,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "f0": [
+    228,
+    304,
+    364
+  ],
+  "elapsed": 1.02
+}

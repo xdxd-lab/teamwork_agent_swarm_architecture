@@ -1,0 +1,306 @@
+{
+  "ambience_only_lufs": -39.86,
+  "speech_by_role": {
+    "PM": {
+      "lines": 15,
+      "mean_lufs": -9.32,
+      "min_lufs": -9.77,
+      "max_lufs": -8.9,
+      "min_margin_lu": 10.56,
+      "min_mono_margin_lu": 11.05
+    },
+    "DEV": {
+      "lines": 6,
+      "mean_lufs": -9.51,
+      "min_lufs": -9.96,
+      "max_lufs": -9.29,
+      "min_margin_lu": 14.85,
+      "min_mono_margin_lu": 15.34
+    }
+  },
+  "lowest_speech_margin_lu": 10.56,
+  "rate_hz": 48000,
+  "samples_per_channel": 7008000,
+  "dialogue": [
+    {
+      "id": "01",
+      "role": "DEV",
+      "length_samples": 196347,
+      "voice_lufs": -9.37,
+      "margin_lu": 14.85,
+      "mono_margin_lu": 15.34
+    },
+    {
+      "id": "02",
+      "role": "PM",
+      "length_samples": 238868,
+      "voice_lufs": -9.24,
+      "margin_lu": 13.02,
+      "mono_margin_lu": 13.51
+    },
+    {
+      "id": "03",
+      "role": "PM",
+      "length_samples": 165237,
+      "voice_lufs": -8.91,
+      "margin_lu": 13.07,
+      "mono_margin_lu": 13.48
+    },
+    {
+      "id": "04",
+      "role": "DEV",
+      "length_samples": 150934,
+      "voice_lufs": -9.96,
+      "margin_lu": 15.32,
+      "mono_margin_lu": 15.84
+    },
+    {
+      "id": "05",
+      "role": "PM",
+      "length_samples": 195066,
+      "voice_lufs": -8.9,
+      "margin_lu": 11.97,
+      "mono_margin_lu": 12.43
+    },
+    {
+      "id": "06",
+      "role": "PM",
+      "length_samples": 206558,
+      "voice_lufs": -9.48,
+      "margin_lu": 13.6,
+      "mono_margin_lu": 14.04
+    },
+    {
+      "id": "07",
+      "role": "DEV",
+      "length_samples": 166753,
+      "voice_lufs": -9.35,
+      "margin_lu": 14.96,
+      "mono_margin_lu": 15.48
+    },
+    {
+      "id": "08",
+      "role": "PM",
+      "length_samples": 260562,
+      "voice_lufs": -9.12,
+      "margin_lu": 13.91,
+      "mono_margin_lu": 14.34
+    },
+    {
+      "id": "09",
+      "role": "PM",
+      "length_samples": 305779,
+      "voice_lufs": -9.77,
+      "margin_lu": 12.38,
+      "mono_margin_lu": 12.79
+    },
+    {
+      "id": "10",
+      "role": "PM",
+      "length_samples": 234510,
+      "voice_lufs": -9.6,
+      "margin_lu": 12.0,
+      "mono_margin_lu": 12.46
+    },
+    {
+      "id": "11",
+      "role": "PM",
+      "length_samples": 238456,
+      "voice_lufs": -9.6,
+      "margin_lu": 10.56,
+      "mono_margin_lu": 11.05
+    },
+    {
+      "id": "12",
+      "role": "DEV",
+      "length_samples": 137902,
+      "voice_lufs": -9.43,
+      "margin_lu": 15.9,
+      "mono_margin_lu": 16.4
+    },
+    {
+      "id": "13",
+      "role": "PM",
+      "length_samples": 159797,
+      "voice_lufs": -9.56,
+      "margin_lu": 13.91,
+      "mono_margin_lu": 14.45
+    },
+    {
+      "id": "14",
+      "role": "PM",
+      "length_samples": 182099,
+      "voice_lufs": -9.4,
+      "margin_lu": 13.78,
+      "mono_margin_lu": 14.23
+    },
+    {
+      "id": "15",
+      "role": "DEV",
+      "length_samples": 191132,
+      "voice_lufs": -9.29,
+      "margin_lu": 15.24,
+      "mono_margin_lu": 15.57
+    },
+    {
+      "id": "16",
+      "role": "PM",
+      "length_samples": 252733,
+      "voice_lufs": -9.14,
+      "margin_lu": 13.76,
+      "mono_margin_lu": 14.07
+    },
+    {
+      "id": "17",
+      "role": "PM",
+      "length_samples": 64061,
+      "voice_lufs": -9.18,
+      "margin_lu": 22.47,
+      "mono_margin_lu": 21.92
+    },
+    {
+      "id": "18",
+      "role": "PM",
+      "length_samples": 157546,
+      "voice_lufs": -9.36,
+      "margin_lu": 16.09,
+      "mono_margin_lu": 16.51
+    },
+    {
+      "id": "19",
+      "role": "PM",
+      "length_samples": 209092,
+      "voice_lufs": -8.99,
+      "margin_lu": 13.51,
+      "mono_margin_lu": 14.01
+    },
+    {
+      "id": "20",
+      "role": "DEV",
+      "length_samples": 152299,
+      "voice_lufs": -9.66,
+      "margin_lu": 15.58,
+      "mono_margin_lu": 16.15
+    },
+    {
+      "id": "21",
+      "role": "PM",
+      "length_samples": 219560,
+      "voice_lufs": -9.49,
+      "margin_lu": 12.71,
+      "mono_margin_lu": 13.18
+    }
+  ],
+  "foot_contacts": 52,
+  "events": [
+    {
+      "time": 1.333,
+      "fx_peak_dbfs": -10.82
+    },
+    {
+      "time": 60.97,
+      "fx_peak_dbfs": -12.24
+    },
+    {
+      "time": 71.0,
+      "fx_peak_dbfs": -15.84
+    },
+    {
+      "time": 71.8,
+      "fx_peak_dbfs": -14.76
+    },
+    {
+      "time": 72.72,
+      "fx_peak_dbfs": -15.49
+    },
+    {
+      "time": 73.85,
+      "fx_peak_dbfs": -13.49
+    },
+    {
+      "time": 74.82,
+      "fx_peak_dbfs": -13.54
+    },
+    {
+      "time": 75.6,
+      "fx_peak_dbfs": -13.06
+    },
+    {
+      "time": 76.22,
+      "fx_peak_dbfs": -11.12
+    },
+    {
+      "time": 81.21,
+      "fx_peak_dbfs": -9.31
+    },
+    {
+      "time": 94.55,
+      "fx_peak_dbfs": -15.98
+    },
+    {
+      "time": 97.6,
+      "fx_peak_dbfs": -11.92
+    },
+    {
+      "time": 100.5,
+      "fx_peak_dbfs": -16.24
+    },
+    {
+      "time": 103.2,
+      "fx_peak_dbfs": -16.13
+    },
+    {
+      "time": 105.58,
+      "fx_peak_dbfs": -20.41
+    },
+    {
+      "time": 112.25,
+      "fx_peak_dbfs": -11.71
+    },
+    {
+      "time": 114.8,
+      "fx_peak_dbfs": -11.06
+    },
+    {
+      "time": 115.35,
+      "fx_peak_dbfs": -11.89
+    },
+    {
+      "time": 116.26,
+      "fx_peak_dbfs": -18.74
+    },
+    {
+      "time": 117.7,
+      "fx_peak_dbfs": -14.92
+    },
+    {
+      "time": 119.14,
+      "fx_peak_dbfs": -17.51
+    },
+    {
+      "time": 120.33,
+      "fx_peak_dbfs": -11.75
+    }
+  ],
+  "chip_right_minus_left_db": [
+    2.49,
+    -0.55,
+    -2.53
+  ],
+  "Master.wav": {
+    "codec": "pcm_s24le",
+    "duration": 146.0,
+    "lufs": -10.46,
+    "peak_dbtp": -1.83,
+    "range_lu": 3.4,
+    "sha256": "55fc6192eca3469b91f938dc0fc87b62357ecbb4b945414576e3260ce7a726ea"
+  },
+  "Master.m4a": {
+    "codec": "aac",
+    "duration": 146.0,
+    "lufs": -10.47,
+    "peak_dbtp": -1.67,
+    "range_lu": 3.3,
+    "sha256": "80963bfdb039c6f72d41fdb02e7f328ccd49ea0cd40de5fadf339659ea372b02"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "axes": "Right handed, +Y up, +Z forward, suffixes refer to X sides",
+  "stride": 1.6,
+  "step": 0.8,
+  "headY": 2.39,
+  "eyeY": 2.452,
+  "indexTip": [
+    0.0,
+    -0.205,
+    0.0
+  ],
+  "parents": {
+    "hips": null,
+    "chest": "hips",
+    "head": "chest",
+    "thigh-": "hips",
+    "shin-": "thigh-",
+    "foot-": "shin-",
+    "arm-": "chest",
+    "fore-": "arm-",
+    "palm-": "fore-",
+    "thumb-": "palm-",
+    "digits-": "palm-",
+    "index-": "palm-",
+    "thigh+": "hips",
+    "shin+": "thigh+",
+    "foot+": "shin+",
+    "arm+": "chest",
+    "fore+": "arm+",
+    "palm+": "fore+",
+    "thumb+": "palm+",
+    "digits+": "palm+",
+    "index+": "palm+"
+  },
+  "animations": [
+    {
+      "name": "Walk",
+      "duration": 1.0,
+      "fps": 30
+    },
+    {
+      "name": "Point",
+      "duration": 2.5,
+      "fps": 30
+    },
+    {
+      "name": "Jump",
+      "duration": 1.2,
+      "fps": 30
+    },
+    {
+      "name": "Wave",
+      "duration": 2.5,
+      "fps": 30
+    }
+  ],
+  "materials": [
+    "shell",
+    "rim LED",
+    "trim",
+    "metal",
+    "rubber",
+    "display",
+    "beacon",
+    "enamel",
+    "edging"
+  ],
+  "models": [
+    {
+      "model": "PM",
+      "parts": 320,
+      "baseline": 59834,
+      "production": 478672,
+      "ratio": 8.0
+    },
+    {
+      "model": "DEV",
+      "parts": 371,
+      "baseline": 67296,
+      "production": 538368,
+      "ratio": 8.0
+    },
+    {
+      "model": "Executor",
+      "parts": 346,
+      "baseline": 60434,
+      "production": 483472,
+      "ratio": 8.0
+    },
+    {
+      "model": "Analyst",
+      "parts": 358,
+      "baseline": 61354,
+      "production": 490832,
+      "ratio": 8.0
+    }
+  ]
+}

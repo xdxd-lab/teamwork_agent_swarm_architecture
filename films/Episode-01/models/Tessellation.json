@@ -1,0 +1,37 @@
+[
+  {
+    "model": "PM",
+    "parts": 320,
+    "baseline": 59834,
+    "production": 478672,
+    "ratio": 8.0
+  },
+  {
+    "model": "DEV",
+    "parts": 371,
+    "baseline": 67296,
+    "production": 538368,
+    "ratio": 8.0
+  },
+  {
+    "model": "Executor",
+    "parts": 346,
+    "baseline": 60434,
+    "production": 483472,
+    "ratio": 8.0
+  },
+  {
+    "model": "Analyst",
+    "parts": 358,
+    "baseline": 61354,
+    "production": 490832,
+    "ratio": 8.0
+  },
+  {
+    "model": "Event",
+    "parts": 120,
+    "baseline": 29184,
+    "production": 233472,
+    "ratio": 8.0
+  }
+]

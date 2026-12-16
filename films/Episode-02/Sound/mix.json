@@ -1,0 +1,221 @@
+{
+  "duration": 146.0,
+  "rate": 48000,
+  "channels": 2,
+  "takes": [
+    {
+      "id": "01",
+      "role": "DEV",
+      "start": 1.65,
+      "stop": 5.74056,
+      "sha256": "f517eaf3b8cf00b085cee4318dae004aac2f0b3518d61dcc2e45c6ea3569b804"
+    },
+    {
+      "id": "02",
+      "role": "PM",
+      "start": 6.48,
+      "stop": 11.45642,
+      "sha256": "dd6b2df78382687b10f0ff83c3e77318e630fa07bca12244a5802a3a8a52fc77"
+    },
+    {
+      "id": "03",
+      "role": "PM",
+      "start": 14.5,
+      "stop": 17.94244,
+      "sha256": "bde00dc70173790515716ce870eb9102dc6b73bb29dce5febfd18a357bfc19e4"
+    },
+    {
+      "id": "04",
+      "role": "DEV",
+      "start": 18.92,
+      "stop": 22.06446,
+      "sha256": "b2e5a0faa8a68df0afdb27c997315a206721f4282e1909158b145f8530c1c2b3"
+    },
+    {
+      "id": "05",
+      "role": "PM",
+      "start": 22.9,
+      "stop": 26.96387,
+      "sha256": "242b7365b31bb36bff55d121cf27c6ef73419f122f6ccb404df9060d9820623b"
+    },
+    {
+      "id": "06",
+      "role": "PM",
+      "start": 27.76,
+      "stop": 32.06329,
+      "sha256": "72145546a917d5b3add59698342b3a9cca6c8a3c367177114d5f4c2c5d75d653"
+    },
+    {
+      "id": "07",
+      "role": "DEV",
+      "start": 32.88,
+      "stop": 36.35402,
+      "sha256": "eebdad159584a04541bef0a05c3d55aa0b0719f6ce931b2ad7d40a4aec70d7ac"
+    },
+    {
+      "id": "08",
+      "role": "PM",
+      "start": 37.36,
+      "stop": 42.78838,
+      "sha256": "5ecf5876e13a02f733324a4be42c88826dd19e99ebab05491c9405fb1a44139f"
+    },
+    {
+      "id": "09",
+      "role": "PM",
+      "start": 44.6,
+      "stop": 50.9704,
+      "sha256": "0b4d441f7def69d8323a8bbfeb36916fb101d33e4c86dcb1fa9a0e168357acff"
+    },
+    {
+      "id": "10",
+      "role": "PM",
+      "start": 52.82,
+      "stop": 57.70562,
+      "sha256": "c850d3d9c0c8daae4cf096e6cc7a86a590d5970072b8a59f12e3d1a21650f8f1"
+    },
+    {
+      "id": "11",
+      "role": "PM",
+      "start": 60.38,
+      "stop": 65.34783,
+      "sha256": "d9d911a2cce7fa34bfc8dbdba5547a05f045e5c298da889ff18563578f158fc9"
+    },
+    {
+      "id": "12",
+      "role": "DEV",
+      "start": 66.73,
+      "stop": 69.60296,
+      "sha256": "644843d8172efbb78f008ca6f84a2d5cdb7b33c18b288f3cecda833893c580e2"
+    },
+    {
+      "id": "13",
+      "role": "PM",
+      "start": 82.65,
+      "stop": 85.9791,
+      "sha256": "f44849fb2464661e4ce6afc3f0f1ea1ff1fa50e98a8cd3df708d3b0dec6c491a"
+    },
+    {
+      "id": "14",
+      "role": "PM",
+      "start": 86.99,
+      "stop": 90.78373,
+      "sha256": "399f313f9d8ffbc291117f4aaf2d0d6fd51e2986e5bc2064f3b90b4cbed968eb"
+    },
+    {
+      "id": "15",
+      "role": "DEV",
+      "start": 92.2,
+      "stop": 96.18192,
+      "sha256": "3592c15bf946385da17dfa3965de3142a8f2f63074eeed8af8440df6b1bb8ae3"
+    },
+    {
+      "id": "16",
+      "role": "PM",
+      "start": 98.1,
+      "stop": 103.36527,
+      "sha256": "3723382ca568fe027f6d50f1e9c66efe6e41b0dcef1c0ccb880e99f2a57888f5"
+    },
+    {
+      "id": "17",
+      "role": "PM",
+      "start": 104.14,
+      "stop": 105.4746,
+      "sha256": "e2a1c6082343f5915b5566899005f1cabdda4708d694467d77127279ae5ad7b2"
+    },
+    {
+      "id": "18",
+      "role": "PM",
+      "start": 108.06,
+      "stop": 111.34221,
+      "sha256": "d09214471ea841a350725fcd9b07b454ed93fcd4904423632b40b879d6474ea2"
+    },
+    {
+      "id": "19",
+      "role": "PM",
+      "start": 122.2,
+      "stop": 126.55608,
+      "sha256": "67acb067944e260698f62a8c5b06da23398f30f7c73bbb6f50d88edab278b4dc"
+    },
+    {
+      "id": "20",
+      "role": "DEV",
+      "start": 131.25,
+      "stop": 134.4229,
+      "sha256": "4a5eac7134a5fb17c7824155f930461bc04cab233f36e940cbb19b18acb936cf"
+    },
+    {
+      "id": "21",
+      "role": "PM",
+      "start": 135.66,
+      "stop": 140.23417,
+      "sha256": "81cbde02ee5c28979101f25b77d3ff89566de3bcc09e30d06be3fd0aaf6d71ca"
+    }
+  ],
+  "beds": {
+    "foot_contacts": 52,
+    "timing_sha256": "2fc17b8a762ce464f2b153b1ef7d53fef586c08adb8587a8af8f1145cabd9039",
+    "sources": {
+      "instruments.py": "7c4ce71d21ecd097bab577f3990380607938b1cc915dfba855fee9b38781e314",
+      "score.py": "422c88ed92b309224c2892dff6381775f4af38efa35c25f1b81aeec4699aa987",
+      "foley.py": "c6ef1988d331fc081a96ab6e096eb107da49421293e297a394df7c215a693dea"
+    }
+  },
+  "Voices": {
+    "lufs": -17.46,
+    "rms_dbfs": -22.72,
+    "sample_peak_dbfs": -7.6
+  },
+  "Score": {
+    "lufs": -25.85,
+    "rms_dbfs": -27.81,
+    "sample_peak_dbfs": -4.63
+  },
+  "Effects": {
+    "lufs": -29.18,
+    "rms_dbfs": -35.03,
+    "sample_peak_dbfs": -9.31
+  },
+  "Sum": {
+    "lufs": -18.37,
+    "rms_dbfs": -21.37,
+    "sample_peak_dbfs": -4.08
+  },
+  "Master": {
+    "lufs": -10.43,
+    "rms_dbfs": -13.35,
+    "sample_peak_dbfs": -1.83,
+    "master_gain_db": 9.1445,
+    "true_peak_dbtp": -1.83,
+    "active_limiter_percent": 31.692,
+    "limiter_p95_db": 2.629
+  },
+  "relative_speech_db": [
+    15.35,
+    13.57,
+    13.36,
+    15.81,
+    12.34,
+    14.15,
+    15.62,
+    14.24,
+    13.02,
+    12.76,
+    10.98,
+    16.38,
+    14.39,
+    14.33,
+    16.31,
+    13.72,
+    22.31,
+    16.57,
+    13.71,
+    16.77,
+    13.24
+  ],
+  "pause": {
+    "lufs": -39.86,
+    "rms_dbfs": -42.56,
+    "sample_peak_dbfs": -29.55
+  },
+  "correlation": 0.9518
+}

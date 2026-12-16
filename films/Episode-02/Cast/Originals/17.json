@@ -1,0 +1,19 @@
+{
+  "id": "17",
+  "role": "PM",
+  "reading": "F",
+  "take": 5,
+  "preset": "serena",
+  "text": "让它跑吧！",
+  "instruct": "自然甜美活潑的台灣女聲，像動畫女主角。笑著輕聲說，語速適中。",
+  "seed": 9144,
+  "temperature": 0.64,
+  "sample_rate": 24000,
+  "duration": 1.44,
+  "f0": [
+    197,
+    279,
+    333
+  ],
+  "elapsed": 0.52
+}

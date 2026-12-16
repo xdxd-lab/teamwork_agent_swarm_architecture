@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "mode": "release",
+  "video": {
+    "Teamwork-02-2K.mp4": {
+      "file": "Teamwork-02-2K.mp4",
+      "sha256": "fb21b1a7b93fa922f686a08488771eed29df3fd3be9e3b37314c0808355e27e0",
+      "width": 2560,
+      "height": 1440,
+      "fps": "30/1",
+      "frames": 4380,
+      "duration_s": 146.0,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "chapter_count": 10,
+      "audio_payload_sha256": "ed767da1bead7a1700a8be7289136c35223e847c7b1b855417a2c186dda2f6a7",
+      "audio_master_payload_sha256": "ed767da1bead7a1700a8be7289136c35223e847c7b1b855417a2c186dda2f6a7",
+      "checks": {
+        "video_present": true,
+        "video_h264": true,
+        "dimensions": true,
+        "frame_rate_30": true,
+        "frames_4380": true,
+        "duration_146s": true,
+        "audio_aac_48k_stereo": true,
+        "chapters_10": true,
+        "faststart": true,
+        "full_decode": true,
+        "audio_packets_match_master": true
+      },
+      "passed": true
+    },
+    "Teamwork-02.mp4": {
+      "file": "Teamwork-02.mp4",
+      "sha256": "547904bf067267b4e1f25d471c2529be3626c358cd3ee87d1c7b60b22462bcaa",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 4380,
+      "duration_s": 146.0,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "chapter_count": 10,
+      "audio_payload_sha256": "ed767da1bead7a1700a8be7289136c35223e847c7b1b855417a2c186dda2f6a7",
+      "audio_master_payload_sha256": "ed767da1bead7a1700a8be7289136c35223e847c7b1b855417a2c186dda2f6a7",
+      "checks": {
+        "video_present": true,
+        "video_h264": true,
+        "dimensions": true,
+        "frame_rate_30": true,
+        "frames_4380": true,
+        "duration_146s": true,
+        "audio_aac_48k_stereo": true,
+        "chapters_10": true,
+        "faststart": true,
+        "full_decode": true,
+        "audio_packets_match_master": true
+      },
+      "passed": true
+    }
+  },
+  "preview": {
+    "file": "PM-Preview.mp4",
+    "sha256": "88067de3ef52cd587cf5f28d3b781c3f2f2a5906303d4425e179b6dadf55b01a",
+    "duration_s": 18.38,
+    "frames_decoded": 551,
+    "duration_about_18_4s": true,
+    "full_decode": true,
+    "passed": true
+  },
+  "subtitles": {
+    "cue_count": 34,
+    "expected_cues": 34,
+    "line_count": 21,
+    "lines_matched": 21,
+    "cue_texts_match_lines": true,
+    "mismatches": [],
+    "sha256": "d70ef5f04f8b0697e499d925a97c60459888e55249c03c17bf436a60565817a7"
+  },
+  "passed": true,
+  "issues": []
+}

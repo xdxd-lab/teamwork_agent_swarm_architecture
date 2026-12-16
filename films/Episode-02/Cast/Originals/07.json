@@ -1,0 +1,19 @@
+{
+  "id": "07",
+  "role": "DEV",
+  "reading": "F",
+  "take": 5,
+  "preset": "ryan",
+  "text": "那两位助手，为什么不也一直留著？",
+  "instruct": "清晰自然的男聲，平靜地說話，語調略帶好奇。",
+  "seed": 9134,
+  "temperature": 0.64,
+  "sample_rate": 24000,
+  "duration": 3.28,
+  "f0": [
+    90,
+    139,
+    428
+  ],
+  "elapsed": 0.83
+}

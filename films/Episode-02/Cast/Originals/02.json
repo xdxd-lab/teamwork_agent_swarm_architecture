@@ -1,0 +1,19 @@
+{
+  "id": "02",
+  "role": "PM",
+  "reading": "N",
+  "take": 12,
+  "preset": "serena",
+  "text": "他们昨天就交卷啦。你看，今天可以从这里接著做。",
+  "instruct": "年轻女声，笑意甜甜的台湾口音，轻柔清澈娓娓道来，发音清晰。",
+  "seed": 7519,
+  "temperature": 0.61,
+  "sample_rate": 24000,
+  "duration": 5.04,
+  "f0": [
+    189,
+    279,
+    339
+  ],
+  "elapsed": 1.27
+}

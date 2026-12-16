@@ -1,0 +1,19 @@
+{
+  "id": "18",
+  "role": "PM",
+  "reading": "G",
+  "take": 6,
+  "preset": "serena",
+  "text": "做完通知你，卡住就早点说。",
+  "instruct": null,
+  "seed": 3269,
+  "temperature": 0.65,
+  "sample_rate": 24000,
+  "duration": 3.04,
+  "f0": [
+    204,
+    274,
+    315
+  ],
+  "elapsed": 1.09
+}

@@ -1,0 +1,23 @@
+{
+  "01": {"take": "M", "duration": 4.09},
+  "02": {"take": "N", "duration": 4.976},
+  "03": {"take": "F", "duration": 3.44},
+  "04": {"take": "F", "max_gap": 0.40, "duration": 3.13},
+  "05": {"take": "D", "max_gap": 0.44, "shift": 1.035, "duration": 4.05},
+  "06": {"take": "D", "duration": 4.30},
+  "07": {"take": "F", "duration": 3.47},
+  "08": {"take": "D", "max_gap": 0.46, "duration": 5.41},
+  "09": {"take": "D", "max_gap": 0.52, "duration": 6.36},
+  "10": {"take": "F", "max_gap": 0.54, "duration": 4.88},
+  "11": {"take": "D", "max_gap": 0.48, "duration": 4.96},
+  "12": {"take": "P", "duration": 2.87},
+  "13": {"take": "H", "duration": 3.33},
+  "14": {"take": "M", "duration": 3.79},
+  "15": {"take": "P", "duration": 3.98},
+  "16": {"take": "H", "duration": 5.25},
+  "17": {"take": "F", "duration": 1.33},
+  "18": {"take": "G", "duration": 3.28},
+  "19": {"take": "G", "max_gap": 0.50, "duration": 4.35},
+  "20": {"take": "N", "duration": 3.17},
+  "21": {"take": "K", "duration": 4.57}
+}

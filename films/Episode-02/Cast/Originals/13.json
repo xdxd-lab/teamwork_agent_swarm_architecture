@@ -1,0 +1,19 @@
+{
+  "id": "13",
+  "role": "PM",
+  "reading": "H",
+  "take": 7,
+  "preset": "serena",
+  "text": "先告诉我，哪一项会影响交付。",
+  "instruct": "说标准的台湾普通话。清澈甜美的年轻女声，像在跟朋友聊天，笑着轻声说。请放慢一些，咬字清楚。",
+  "seed": 8358,
+  "temperature": 0.65,
+  "sample_rate": 24000,
+  "duration": 3.12,
+  "f0": [
+    192,
+    262,
+    307
+  ],
+  "elapsed": 0.77
+}

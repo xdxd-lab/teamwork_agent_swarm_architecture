@@ -1,0 +1,325 @@
+{
+  "01": {
+    "role": "DEV",
+    "duration": 4.0906,
+    "budget": 4.45,
+    "f0": [
+      92,
+      150,
+      194
+    ],
+    "speed": 1.0001,
+    "source": {
+      "take": "M",
+      "duration": 4.09
+    }
+  },
+  "02": {
+    "role": "PM",
+    "duration": 4.9764,
+    "budget": 5.97,
+    "f0": [
+      188,
+      277,
+      340
+    ],
+    "speed": 1.0001,
+    "source": {
+      "take": "N",
+      "duration": 4.976
+    }
+  },
+  "03": {
+    "role": "PM",
+    "duration": 3.4424,
+    "budget": 4.1,
+    "f0": [
+      195,
+      250,
+      329
+    ],
+    "speed": 0.8816,
+    "source": {
+      "take": "F",
+      "duration": 3.44
+    }
+  },
+  "04": {
+    "role": "DEV",
+    "duration": 3.1445,
+    "budget": 3.56,
+    "f0": [
+      102,
+      137,
+      157
+    ],
+    "speed": 1.084,
+    "source": {
+      "take": "F",
+      "max_gap": 0.4,
+      "duration": 3.13
+    }
+  },
+  "05": {
+    "role": "PM",
+    "duration": 4.0639,
+    "budget": 4.65,
+    "f0": [
+      193,
+      240,
+      363
+    ],
+    "speed": 0.9852,
+    "source": {
+      "take": "D",
+      "max_gap": 0.44,
+      "shift": 1.035,
+      "duration": 4.05
+    }
+  },
+  "06": {
+    "role": "PM",
+    "duration": 4.3033,
+    "budget": 4.59,
+    "f0": [
+      213,
+      281,
+      349
+    ],
+    "speed": 0.8873,
+    "source": {
+      "take": "D",
+      "duration": 4.3
+    }
+  },
+  "07": {
+    "role": "DEV",
+    "duration": 3.474,
+    "budget": 4.02,
+    "f0": [
+      90,
+      133,
+      422
+    ],
+    "speed": 0.9197,
+    "source": {
+      "take": "F",
+      "duration": 3.47
+    }
+  },
+  "08": {
+    "role": "PM",
+    "duration": 5.4284,
+    "budget": 6.19,
+    "f0": [
+      205,
+      254,
+      300
+    ],
+    "speed": 1.0134,
+    "source": {
+      "take": "D",
+      "max_gap": 0.46,
+      "duration": 5.41
+    }
+  },
+  "09": {
+    "role": "PM",
+    "duration": 6.3704,
+    "budget": 6.98,
+    "f0": [
+      192,
+      261,
+      334
+    ],
+    "speed": 0.9856,
+    "source": {
+      "take": "D",
+      "max_gap": 0.52,
+      "duration": 6.36
+    }
+  },
+  "10": {
+    "role": "PM",
+    "duration": 4.8856,
+    "budget": 5.42,
+    "f0": [
+      200,
+      274,
+      344
+    ],
+    "speed": 0.9651,
+    "source": {
+      "take": "F",
+      "max_gap": 0.54,
+      "duration": 4.88
+    }
+  },
+  "11": {
+    "role": "PM",
+    "duration": 4.9678,
+    "budget": 5.59,
+    "f0": [
+      197,
+      251,
+      308
+    ],
+    "speed": 0.9957,
+    "source": {
+      "take": "D",
+      "max_gap": 0.48,
+      "duration": 4.96
+    }
+  },
+  "12": {
+    "role": "DEV",
+    "duration": 2.873,
+    "budget": 3.23,
+    "f0": [
+      102,
+      136,
+      157
+    ],
+    "speed": 1.001,
+    "source": {
+      "take": "P",
+      "duration": 2.87
+    }
+  },
+  "13": {
+    "role": "PM",
+    "duration": 3.3291,
+    "budget": 4.04,
+    "f0": [
+      192,
+      262,
+      307
+    ],
+    "speed": 0.9289,
+    "source": {
+      "take": "H",
+      "duration": 3.33
+    }
+  },
+  "14": {
+    "role": "PM",
+    "duration": 3.7937,
+    "budget": 4.6,
+    "f0": [
+      220,
+      288,
+      353
+    ],
+    "speed": 0.8815,
+    "source": {
+      "take": "M",
+      "duration": 3.79
+    }
+  },
+  "15": {
+    "role": "DEV",
+    "duration": 3.9819,
+    "budget": 4.77,
+    "f0": [
+      90,
+      145,
+      189
+    ],
+    "speed": 0.8655,
+    "source": {
+      "take": "P",
+      "duration": 3.98
+    }
+  },
+  "16": {
+    "role": "PM",
+    "duration": 5.2653,
+    "budget": 5.78,
+    "f0": [
+      218,
+      261,
+      348
+    ],
+    "speed": 1.0358,
+    "source": {
+      "take": "H",
+      "duration": 5.25
+    }
+  },
+  "17": {
+    "role": "PM",
+    "duration": 1.3346,
+    "budget": 1.58,
+    "f0": [
+      198,
+      280,
+      334
+    ],
+    "speed": 1.0185,
+    "source": {
+      "take": "F",
+      "duration": 1.33
+    }
+  },
+  "18": {
+    "role": "PM",
+    "duration": 3.2822,
+    "budget": 3.84,
+    "f0": [
+      205,
+      274,
+      315
+    ],
+    "speed": 0.9129,
+    "source": {
+      "take": "G",
+      "duration": 3.28
+    }
+  },
+  "19": {
+    "role": "PM",
+    "duration": 4.3561,
+    "budget": 4.94,
+    "f0": [
+      202,
+      287,
+      360
+    ],
+    "speed": 0.9106,
+    "source": {
+      "take": "G",
+      "max_gap": 0.5,
+      "duration": 4.35
+    }
+  },
+  "20": {
+    "role": "DEV",
+    "duration": 3.1729,
+    "budget": 3.77,
+    "f0": [
+      91,
+      135,
+      151
+    ],
+    "speed": 0.8697,
+    "source": {
+      "take": "N",
+      "duration": 3.17
+    }
+  },
+  "21": {
+    "role": "PM",
+    "duration": 4.5742,
+    "budget": 5.19,
+    "f0": [
+      228,
+      303,
+      363
+    ],
+    "speed": 0.9015,
+    "source": {
+      "take": "K",
+      "duration": 4.57
+    }
+  }
+}

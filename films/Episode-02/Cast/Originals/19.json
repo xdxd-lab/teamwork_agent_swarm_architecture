@@ -1,0 +1,19 @@
+{
+  "id": "19",
+  "role": "PM",
+  "reading": "G",
+  "take": 6,
+  "preset": "serena",
+  "text": "两个尺寸都在本机验完了。实机，还没测喔！",
+  "instruct": null,
+  "seed": 3270,
+  "temperature": 0.65,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "f0": [
+    201,
+    287,
+    358
+  ],
+  "elapsed": 1.48
+}

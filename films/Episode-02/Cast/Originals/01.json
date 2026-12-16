@@ -1,0 +1,19 @@
+{
+  "id": "01",
+  "role": "DEV",
+  "reading": "M",
+  "take": 11,
+  "preset": "ryan",
+  "text": "昨天四个人，今天怎么只剩我们两个？",
+  "instruct": "说普通话，年轻男生，中低音，轻松自然地讲话，温和中带一点好奇，语速适中。",
+  "seed": 15499,
+  "temperature": 0.7,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "f0": [
+    93,
+    154,
+    213
+  ],
+  "elapsed": 1.06
+}

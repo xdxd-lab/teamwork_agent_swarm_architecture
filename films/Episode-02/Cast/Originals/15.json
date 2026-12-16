@@ -1,0 +1,19 @@
+{
+  "id": "15",
+  "role": "DEV",
+  "reading": "P",
+  "take": 13,
+  "preset": "ryan",
+  "text": "那我每隔一分钟，只问一句，好了吗？",
+  "instruct": "语气平静、温暖清晰的男声和朋友聊天，发音清楚。",
+  "seed": 2558,
+  "temperature": 0.67,
+  "sample_rate": 24000,
+  "duration": 3.52,
+  "f0": [
+    88,
+    144,
+    192
+  ],
+  "elapsed": 0.94
+}

@@ -1,0 +1,19 @@
+{
+  "id": "20",
+  "role": "DEV",
+  "reading": "N",
+  "take": 12,
+  "preset": "ryan",
+  "text": "明天，又只剩我们两个啦？",
+  "instruct": "青年男声，声音清晰，略带轻松笑意，自然的聊天语气。",
+  "seed": 7537,
+  "temperature": 0.61,
+  "sample_rate": 24000,
+  "duration": 2.8,
+  "f0": [
+    91,
+    137,
+    152
+  ],
+  "elapsed": 0.76
+}

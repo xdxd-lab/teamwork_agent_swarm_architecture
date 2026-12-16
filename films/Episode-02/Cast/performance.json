@@ -1,0 +1,373 @@
+{
+  "01": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      82,
+      133,
+      194
+    ],
+    "last_voiced_windows_hz": [
+      109,
+      143
+    ],
+    "question": true,
+    "paraformer": "昨天四个人今天怎么只剩我们两个",
+    "same_voice_cosine": 0.815,
+    "other_voice_cosine": 0.2
+  },
+  "02": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      190,
+      280,
+      340
+    ],
+    "last_voiced_windows_hz": [
+      315,
+      255,
+      186
+    ],
+    "question": false,
+    "paraformer": "他们昨天就交卷了你看今天可以从这里接着做",
+    "same_voice_cosine": 0.891,
+    "other_voice_cosine": 0.239,
+    "first_clause_particle": {
+      "utterance": "chosen",
+      "start": 1.32,
+      "end": 1.572,
+      "dur": 0.252,
+      "window_F123_Hz": [
+        1065,
+        1670,
+        3812
+      ],
+      "isolated_recognitions": [
+        "啦",
+        "到啦"
+      ]
+    }
+  },
+  "03": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      193,
+      245,
+      328
+    ],
+    "last_voiced_windows_hz": [
+      214,
+      196,
+      262
+    ],
+    "question": true,
+    "paraformer": "你还记得昨天为什么不把字缩小吗",
+    "same_voice_cosine": 0.846,
+    "other_voice_cosine": 0.217
+  },
+  "04": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      101,
+      137,
+      152
+    ],
+    "last_voiced_windows_hz": [
+      129,
+      136,
+      142
+    ],
+    "question": false,
+    "paraformer": "试过啦放得下却看不清",
+    "same_voice_cosine": 0.716,
+    "other_voice_cosine": 0.182
+  },
+  "05": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      193,
+      240,
+      363
+    ],
+    "last_voiced_windows_hz": [
+      184,
+      195,
+      214
+    ],
+    "question": false,
+    "paraformer": "我记住答应了什么你记住试过什么",
+    "same_voice_cosine": 0.827,
+    "other_voice_cosine": 0.187
+  },
+  "06": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      212,
+      280,
+      348
+    ],
+    "last_voiced_windows_hz": [
+      271,
+      238,
+      202
+    ],
+    "question": false,
+    "paraformer": "使用者也能打开你的窗格看看我们怎么决定的",
+    "same_voice_cosine": 0.863,
+    "other_voice_cosine": 0.258
+  },
+  "07": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      87,
+      122,
+      224
+    ],
+    "last_voiced_windows_hz": [
+      85,
+      151,
+      158
+    ],
+    "question": true,
+    "paraformer": "那两位助手为什么不也一直留着",
+    "same_voice_cosine": 0.867,
+    "other_voice_cosine": 0.213
+  },
+  "08": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      206,
+      255,
+      299
+    ],
+    "last_voiced_windows_hz": [
+      207,
+      246,
+      307
+    ],
+    "question": true,
+    "paraformer": "以前我们共用两位助手做完了这份要交给谁呀",
+    "same_voice_cosine": 0.902,
+    "other_voice_cosine": 0.189
+  },
+  "09": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      189,
+      258,
+      332
+    ],
+    "last_voiced_windows_hz": [
+      206,
+      152,
+      171
+    ],
+    "question": false,
+    "paraformer": "后来分成四个谁派工就交给谁可有人在排队有人却在等",
+    "same_voice_cosine": 0.878,
+    "other_voice_cosine": 0.213
+  },
+  "10": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      202,
+      275,
+      344
+    ],
+    "last_voiced_windows_hz": [
+      210,
+      203,
+      201
+    ],
+    "question": false,
+    "paraformer": "所以呀我们把分工留下来需要几个就找几个",
+    "same_voice_cosine": 0.848,
+    "other_voice_cosine": 0.229
+  },
+  "11": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      187,
+      249,
+      300
+    ],
+    "last_voiced_windows_hz": [
+      269,
+      239,
+      161
+    ],
+    "question": false,
+    "paraformer": "像今天要测两种宽度同一种工作就分两路做",
+    "same_voice_cosine": 0.87,
+    "other_voice_cosine": 0.235
+  },
+  "12": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      94,
+      134,
+      157
+    ],
+    "last_voiced_windows_hz": [
+      76,
+      96,
+      141
+    ],
+    "question": true,
+    "paraformer": "这些记录全都传给你吗",
+    "same_voice_cosine": 0.833,
+    "other_voice_cosine": 0.209
+  },
+  "13": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      191,
+      261,
+      308
+    ],
+    "last_voiced_windows_hz": [
+      339,
+      359,
+      338
+    ],
+    "question": false,
+    "paraformer": "先告诉我哪一项会影响交付",
+    "same_voice_cosine": 0.859,
+    "other_voice_cosine": 0.217
+  },
+  "14": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      219,
+      289,
+      353
+    ],
+    "last_voiced_windows_hz": [
+      299,
+      290,
+      248
+    ],
+    "question": false,
+    "paraformer": "细节留个位置我需要的时候再看",
+    "same_voice_cosine": 0.83,
+    "other_voice_cosine": 0.23
+  },
+  "15": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      85,
+      131,
+      184
+    ],
+    "last_voiced_windows_hz": [
+      81,
+      102,
+      166
+    ],
+    "question": true,
+    "paraformer": "那我每隔一分钟只问一句好了吗",
+    "same_voice_cosine": 0.852,
+    "other_voice_cosine": 0.19
+  },
+  "16": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      218,
+      261,
+      347
+    ],
+    "last_voiced_windows_hz": [
+      261,
+      297,
+      206
+    ],
+    "question": false,
+    "paraformer": "每问一次模型都可能得再读一遍前面的对话",
+    "same_voice_cosine": 0.896,
+    "other_voice_cosine": 0.206
+  },
+  "17": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      201,
+      283,
+      333
+    ],
+    "last_voiced_windows_hz": [
+      272,
+      284,
+      251
+    ],
+    "question": false,
+    "paraformer": "让他跑吧",
+    "same_voice_cosine": 0.669,
+    "other_voice_cosine": 0.039
+  },
+  "18": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      200,
+      273,
+      315
+    ],
+    "last_voiced_windows_hz": [
+      261,
+      268,
+      278
+    ],
+    "question": false,
+    "paraformer": "做完通知你卡住就早点说",
+    "same_voice_cosine": 0.888,
+    "other_voice_cosine": 0.196
+  },
+  "19": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      202,
+      287,
+      359
+    ],
+    "last_voiced_windows_hz": [
+      325,
+      282,
+      293
+    ],
+    "question": false,
+    "paraformer": "两个尺寸都在本机验完了时机还没测哦",
+    "same_voice_cosine": 0.915,
+    "other_voice_cosine": 0.179
+  },
+  "20": {
+    "role": "DEV",
+    "pitchHz_P10_P50_P90": [
+      90,
+      132,
+      150
+    ],
+    "last_voiced_windows_hz": [
+      96,
+      114,
+      129
+    ],
+    "question": true,
+    "paraformer": "明天又只剩我们两个啦",
+    "same_voice_cosine": 0.818,
+    "other_voice_cosine": 0.23
+  },
+  "21": {
+    "role": "PM",
+    "pitchHz_P10_P50_P90": [
+      228,
+      304,
+      362
+    ],
+    "last_voiced_windows_hz": [
+      227,
+      228,
+      238
+    ],
+    "question": false,
+    "paraformer": "嗯可是我们已经不用从头开始了呀",
+    "same_voice_cosine": 0.783,
+    "other_voice_cosine": 0.212
+  }
+}

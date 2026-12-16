@@ -1,0 +1,56 @@
+;FFMETADATA1
+title=昨天四個人，今天怎麼只剩我們兩個？
+album=Teamwork × Agent Swarm
+track=2
+date=2026
+description=兩個常駐窗格、一張驗收卡和隨任務加入的助手。PM 與 DEV 在資料中心重演團隊的三次設計。
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=14350
+title=昨天的四人合照
+[CHAPTER]
+TIMEBASE=1/1000
+START=14350
+END=32640
+title=Teamwork｜兩扇窗記住不同的事
+[CHAPTER]
+TIMEBASE=1/1000
+START=32640
+END=60100
+title=從共用助手到按需派工
+[CHAPTER]
+TIMEBASE=1/1000
+START=60100
+END=70400
+title=Agent Swarm｜兩路並行
+[CHAPTER]
+TIMEBASE=1/1000
+START=70400
+END=82400
+title=PM 的想像｜要把全部都交給我？
+[CHAPTER]
+TIMEBASE=1/1000
+START=82400
+END=92000
+title=Context｜讓證據找得到
+[CHAPTER]
+TIMEBASE=1/1000
+START=92000
+END=105750
+title=Polling｜只問一句好了嗎
+[CHAPTER]
+TIMEBASE=1/1000
+START=105750
+END=119000
+title=等事件、收齊結果、核對證據
+[CHAPTER]
+TIMEBASE=1/1000
+START=119000
+END=131120
+title=交付與收工｜實機還沒測喔
+[CHAPTER]
+TIMEBASE=1/1000
+START=131120
+END=146000
+title=明天又只剩我們兩個？
