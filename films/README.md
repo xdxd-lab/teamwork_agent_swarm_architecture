@@ -1,6 +1,6 @@
 # 動畫製作交接
 
-兩集都用 Python 生成場景和動作，Metal 繪製 3D 畫面，Skia 疊加投影和字幕，FFmpeg 封裝。第一集的完整製作目錄獨立在 `Episode-01/`。第二集在本目錄使用 `src/`、`work/` 及 `Episode-02/`，後續有改過骨架、表情和材質。兩套程式須分開使用。
+兩集都用 Python 生成場景和動作，Metal 繪製 3D 畫面，Skia 疊加投影和字幕，FFmpeg 封裝。第一集的公開製作檔獨立在 `Episode-01/`。第二集在本目錄使用 `src/`、`work/` 及 `Episode-02/`，後續有改過骨架、表情和材質。兩套程式須分開使用。
 
 ## 先預覽，再決定是否完整渲染
 
@@ -33,6 +33,8 @@ bash Episode-02/rebuild.sh
 ```
 
 ## 找到要改的地方
+
+先看[說明牌、過載表情與白狐耳麥](../docs/visuals/README.md)。新配音請先讀[後續配音的選擇](../docs/HANDOFF.md#後續配音的選擇)。
 
 - **分鏡與節奏**　[定稿](Episode-02/Script-v1.0.zh-TW.md) → [切鏡與時間取樣](Episode-02/direct.py)。開場和兩扇窗在 `memory.py`，三站演進在 `stations.py`，PM 過載在 `weight.py`，輪詢與 Join 在 `events.py`，回報和收工在 `finish.py`。
 - **動作與技術圖解**　[角色控制](Episode-02/play.py)、[手勢](Episode-02/gestures.py)、[白狐耳麥](src/fox_headset.py)、[機櫃細節](src/cabinets.py)。[渲染器設定](Episode-02/engine.sh)從 `src/Aisle.metal` 產生本集表情版本。改 shader 時同步檢查替換字串。
